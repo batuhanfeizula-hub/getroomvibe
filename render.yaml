@@ -1,0 +1,21 @@
+# Render.com blueprint — one-click hosting for getroomvibe.com
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: getroomvibe
+    runtime: node
+    plan: free
+    buildCommand: node tools/build.js
+    startCommand: node server/server.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 20.11.1
+      - key: SITE_URL
+        value: https://getroomvibe.com
+      - key: TRIAL_DAYS
+        value: "30"
+      # Set this in the Render dashboard (Environment) — never commit it.
+      - key: STRIPE_SECRET_KEY
+        sync: false

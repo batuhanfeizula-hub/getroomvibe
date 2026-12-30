@@ -1,0 +1,124 @@
+<!--META
+{
+  "key": "checkout",
+  "file": "checkout.html",
+  "title": "Checkout — Secure Subscription Checkout | GetRoomVibe",
+  "desc": "Review your GetRoomVibe monthly plan and continue to secure Stripe checkout. Payments are encrypted and handled by Stripe."
+}
+-->
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>Checkout</nav>
+    <p class="eyebrow">Checkout</p>
+    <h1>Confirm your <span class="accent">subscription.</span></h1>
+    <p>Review your plan, tell us who we are building for and continue to secure payment. Card details are entered only on Stripe's hosted checkout page.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div id="checkout-empty" hidden>
+      <div class="form-shell" style="max-width:640px;margin-inline:auto;text-align:center">
+        <p class="eyebrow" style="justify-content:center">No plan selected</p>
+        <h2 style="margin-bottom:1rem">Choose a plan to continue.</h2>
+        <p class="muted" style="margin:0 auto 1.8rem">Pick the subscription that fits your property and we will bring you back here.</p>
+        <a class="btn" href="pricing.html">View Plans</a>
+      </div>
+    </div>
+
+    <div class="checkout-grid" id="checkout-body">
+      <div class="form-shell" data-reveal="left">
+        <div class="steps-indicator" aria-hidden="true"><span>Step 01 Account</span> <i></i> <b>Step 02 Checkout</b></div>
+        <form id="checkout-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="co-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="co-name" name="name" autocomplete="name" placeholder="e.g. Elena Petrova" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="co-email">Email for receipts <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="co-email" name="email" autocomplete="email" placeholder="you@yourhotel.com" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="co-company">Hotel or brand name</label>
+              <input type="text" id="co-company" name="company" autocomplete="organization" placeholder="e.g. Maison Lumière">
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="co-country">Billing country <span class="req" aria-hidden="true">*</span></label>
+              <select id="co-country" name="country" autocomplete="country-name" required>
+                <option value="" disabled selected>Select country</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Bulgaria</option>
+                <option>Germany</option>
+                <option>France</option>
+                <option>Italy</option>
+                <option>Spain</option>
+                <option>Greece</option>
+                <option>United Arab Emirates</option>
+                <option>Other</option>
+              </select>
+              <span class="field-error"></span>
+            </div>
+          </div>
+
+          <fieldset style="border:0;margin-top:1.9rem">
+            <legend style="font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim);margin-bottom:.4rem">Your monthly plan</legend>
+            <div class="plan-switch">
+              <label><span><input type="radio" name="plan" value="starter"> <strong>Starter</strong></span><span class="ps-price">$250 <small>/ mo</small></span></label>
+              <label><span><input type="radio" name="plan" value="professional"> <strong>Professional</strong></span><span class="ps-price">$350 <small>/ mo</small></span></label>
+              <label><span><input type="radio" name="plan" value="business"> <strong>Business</strong></span><span class="ps-price">$400 <small>/ mo</small></span></label>
+              <label><span><input type="radio" name="plan" value="enterprise"> <strong>Enterprise</strong></span><span class="ps-price">$600 <small>/ mo</small></span></label>
+            </div>
+          </fieldset>
+
+          <div class="field full" style="margin-top:1.6rem">
+            <label class="checkbox">
+              <input type="checkbox" id="co-terms" name="terms" required>
+              <span>I agree to the <a href="terms.html">Terms &amp; Conditions</a>, including the monthly subscription and cancellation terms, and I have read the <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+            <span class="field-error"></span>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-lg btn-block" id="pay-btn" type="submit">Continue to Secure Payment
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="form-note" style="margin-top:1rem">You will be taken to Stripe's secure hosted checkout to enter your payment details. Nothing is charged until you confirm there.</p>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside class="order-card" data-reveal="right" aria-label="Order summary">
+        <p class="eyebrow" style="margin-bottom:1rem">Order summary</p>
+        <div class="order-plan">
+          <div>
+            <h3 id="order-plan-name">Professional</h3>
+            <p class="plan-desc" id="order-plan-desc">For independent hotels that want direct bookings.</p>
+          </div>
+          <div class="price" id="order-plan-price">$350<small>per month, USD</small></div>
+        </div>
+        <div class="order-lines">
+          <div class="order-line"><span>Monthly subscription</span><strong>Billed every month</strong></div>
+          <div class="order-line"><span>Design &amp; development</span><strong>Included</strong></div>
+          <div class="order-line"><span>Hosting care &amp; support</span><strong>Included</strong></div>
+          <div class="order-line"><span>Setup fee</span><strong>$0</strong></div>
+          <div class="order-line is-trial" data-trial-line hidden><span>Free trial</span><strong><span data-trial-days>30</span> days free</strong></div>
+        </div>
+        <div class="order-total">
+          <span>Total due today</span>
+          <strong id="order-total-amount">$350<small>/month</small></strong>
+        </div>
+        <div class="order-secure">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>Payments are processed by <strong style="color:var(--cream-dim)">Stripe</strong> over an encrypted connection. GetRoomVibe never stores your card details.</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

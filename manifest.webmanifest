@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "GetRoomVibe — Hotel Websites & 3D Tours",
+  "short_name": "GetRoomVibe",
+  "description": "Premium hotel websites with 3D virtual tours. Monthly plans with a 30-day free trial.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070709",
+  "theme_color": "#070709",
+  "lang": "en",
+  "categories": ["business", "design"],
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

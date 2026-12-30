@@ -1,0 +1,106 @@
+<!--META
+{
+  "key": "contact",
+  "file": "contact.html",
+  "title": "Contact — Talk to the GetRoomVibe Studio",
+  "desc": "Tell GetRoomVibe about your hotel or resort. Ask a question, request a proposal or start your website project — we reply within one business day."
+}
+-->
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</nav>
+    <p class="eyebrow">Contact</p>
+    <h1>Tell us about <span class="accent">your hotel.</span></h1>
+    <p>Whether you are ready to start or simply exploring options, write to us. A senior member of the studio will reply within one business day.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info" data-reveal="left">
+        <div class="contact-block">
+          <p class="label">Email</p>
+          <a href="mailto:hello@getroomvibe.com">hello@getroomvibe.com</a>
+          <small>For new projects, questions and partnerships.</small>
+        </div>
+        <div class="contact-block">
+          <p class="label">Response time</p>
+          <p>Within one business day</p>
+          <small>Monday to Friday · 9:00 – 18:00 CET</small>
+        </div>
+        <div class="contact-block">
+          <p class="label">Where we work</p>
+          <p>Remote studio, Europe</p>
+          <small>Working with hotels, resorts and villa brands worldwide.</small>
+        </div>
+        <div class="contact-block">
+          <p class="label">Already decided?</p>
+          <p style="font-size:1.25rem;line-height:1.5"><a href="pricing.html">Choose a plan</a> and start your project in minutes.</p>
+          <small>Or go straight to <a href="register.html" style="color:var(--gold-2);font-size:.86rem">registration</a>.</small>
+        </div>
+      </div>
+
+      <div class="form-shell" data-reveal="right">
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="c-name" name="fullName" autocomplete="name" placeholder="e.g. Elena Petrova" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="c-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="c-email" name="email" autocomplete="email" placeholder="you@yourhotel.com" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="c-hotel">Hotel or brand name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="c-hotel" name="hotel" autocomplete="organization" placeholder="e.g. Maison Lumière" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="c-website">Current website <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></label>
+              <input type="text" id="c-website" name="website" inputmode="url" placeholder="www.yourhotel.com">
+              <span class="field-error"></span>
+            </div>
+            <div class="field full">
+              <label for="c-budget">What are you interested in? <span class="req" aria-hidden="true">*</span></label>
+              <select id="c-budget" name="interest" required>
+                <option value="" disabled selected>Select an option</option>
+                <option>New hotel website (monthly plan)</option>
+                <option>Redesign of an existing website</option>
+                <option>Direct booking integration</option>
+                <option>SEO &amp; ongoing management</option>
+                <option>Not sure yet — I would like advice</option>
+              </select>
+              <span class="field-error"></span>
+            </div>
+            <div class="field full">
+              <label for="c-message">Your message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="c-message" name="message" placeholder="Tell us about your property, your guests and what you would like to achieve online." required></textarea>
+              <span class="field-error"></span>
+            </div>
+          </div>
+
+          <div class="field full" style="margin-top:1.15rem">
+            <label class="checkbox">
+              <input type="checkbox" id="c-consent" name="consent" required>
+              <span>I agree that GetRoomVibe may use my details to respond to this enquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+            <span class="field-error"></span>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-lg" type="submit">Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note">We reply within one business day. No spam, ever.</p>
+          </div>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

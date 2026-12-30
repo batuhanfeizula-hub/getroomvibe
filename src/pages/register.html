@@ -1,0 +1,107 @@
+<!--META
+{
+  "key": "register",
+  "file": "register.html",
+  "title": "Registration — Create Your GetRoomVibe Account",
+  "desc": "Create your GetRoomVibe account, choose a monthly plan for your hotel website and continue to secure checkout."
+}
+-->
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>Registration</nav>
+    <p class="eyebrow">Registration</p>
+    <h1>Create your <span class="accent">account.</span></h1>
+    <p>Tell us a little about your property and choose a plan. It takes less than a minute — next you will confirm your subscription at secure checkout.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="auth-wrap">
+      <div class="form-shell" data-reveal="left">
+        <div class="steps-indicator" aria-hidden="true"><b>Step 01</b> Account details <i></i> <span>Step 02 Checkout</span></div>
+        <form id="register-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="reg-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="reg-name" name="fullName" autocomplete="name" placeholder="e.g. Elena Petrova" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-email">Work email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="reg-email" name="email" autocomplete="email" placeholder="you@yourhotel.com" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-phone">Phone <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></label>
+              <input type="tel" id="reg-phone" name="phone" autocomplete="tel" placeholder="+1 555 000 0000">
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-company">Hotel or brand name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="reg-company" name="company" autocomplete="organization" placeholder="e.g. Maison Lumière" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-type">Property type <span class="req" aria-hidden="true">*</span></label>
+              <select id="reg-type" name="propertyType" required>
+                <option value="" disabled selected>Select property type</option>
+                <option>Boutique hotel</option>
+                <option>Luxury resort</option>
+                <option>Modern city hotel</option>
+                <option>Spa or wellness retreat</option>
+                <option>Beach resort or villas</option>
+                <option>Hotel group (multiple properties)</option>
+                <option>Other hospitality business</option>
+              </select>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-plan">Monthly plan <span class="req" aria-hidden="true">*</span></label>
+              <select id="reg-plan" name="plan" required>
+                <option value="starter">Starter — $250 / month</option>
+                <option value="professional" selected>Professional — $350 / month</option>
+                <option value="business">Business — $400 / month</option>
+                <option value="enterprise">Enterprise — $600 / month</option>
+              </select>
+              <span class="field-error"></span>
+            </div>
+          </div>
+
+          <div class="field full" style="margin-top:1.15rem">
+            <label class="checkbox">
+              <input type="checkbox" id="reg-terms" name="terms" required>
+              <span>I agree to the <a href="terms.html">Terms &amp; Conditions</a> and the <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+            <span class="field-error"></span>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-lg" type="submit">Create Account &amp; Continue
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note">You will confirm your plan on the next step. No card details are needed until secure checkout.</p>
+          </div>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside class="auth-aside" data-reveal="right">
+        <p class="eyebrow">Why create an account</p>
+        <h2>A website worthy of your hotel — <span class="accent">without the upfront cost.</span></h2>
+        <p>Your account lets us prepare your project brief and keeps your plan details in one place. After registration you go straight to checkout to activate your subscription.</p>
+        <ul class="auth-points">
+          <li><span class="dot">✓</span><span><strong>Choose your plan</strong> — Starter, Professional, Business or Enterprise. Change it later at any time.</span></li>
+          <li><span class="dot">✓</span><span><strong>Secure payment</strong> — checkout is hosted by Stripe, so your card details stay private.</span></li>
+          <li><span class="dot">✓</span><span><strong>Instant kick-off</strong> — we email you within one business day to schedule your discovery call.</span></li>
+          <li><span class="dot">✓</span><span><strong>Cancel anytime</strong> — monthly billing with 30 days' notice and a smooth handover.</span></li>
+        </ul>
+        <div style="margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid var(--line)">
+          <p class="small muted" style="margin-bottom:.6rem">Prefer to talk first?</p>
+          <p style="font-family:var(--font-display);font-size:1.5rem;color:var(--cream);line-height:1.3">Write to <a href="mailto:hello@getroomvibe.com" style="color:var(--gold-2)">hello@getroomvibe.com</a></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
