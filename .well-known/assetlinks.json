@@ -1,1 +1,8 @@
-[]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.getroomvibe.twa",
+        "sha256_cert_fingerprints": ["51:BD:EE:D7:3E:67:7A:4A:1A:43:10:55:F6:DF:BC:7C:39:FB:7A:F8:E3:8B:9B:36:EB:10:20:CA:62:B1:26:6D"]
+      }
+    }]
